@@ -1,7 +1,6 @@
 package aoc
 
 import (
-	"fmt"
 	"strconv"
 	"strings"
 )
@@ -29,7 +28,7 @@ func Blocks(s string) []string {
 func Int(s string) int {
 	n, err := strconv.Atoi(strings.TrimSpace(s))
 	if err != nil {
-		panic(fmt.Sprintf("aoc.Int: %v", err))
+		panic(err)
 	}
 	return n
 }
