@@ -19,6 +19,10 @@ func Part1(input string) any {
 	var key1, key2, key3 string
 
 	for k, v := range counts {
+		if v <= count3 {
+			continue
+		}
+
 		if v > count1 {
 			count3 = count2
 			key3 = key2
@@ -56,6 +60,10 @@ func Part2(input string) any {
 	var key1, key2, key3 string
 
 	for k, v := range counts {
+		if v == 1 && count1 == 1<<31-1 {
+			continue
+		}
+
 		if v < count1 {
 			count3 = count2
 			key3 = key2
